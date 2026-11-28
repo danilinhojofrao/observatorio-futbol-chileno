@@ -1,0 +1,88 @@
+name: TNT Trends Daily Fetch
+
+on:
+  schedule:
+    # 01:05 UTC = 22:05 hora de Chile (America/Santiago, UTC-3) del día anterior.
+    # Cubre del 28 de noviembre al 7 de diciembre en hora de Chile (29-30 nov y 1-8 dic UTC).
+    - cron: "5 1 28-30 11 *"
+    - cron: "5 1 1-8 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tnt-trends-daily
+  cancel-in-progress: false
+
+jobs:
+  fetch-trends:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Santiago
+      END_DATE: "2026-12-07"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check date window and existing daily CSV
+        id: check
+        shell: bash
+        run: |
+          TODAY=$(date +%Y-%m-%d)
+          CSV_PATH="modulo_b_tnt/data/trends_${TODAY}.csv"
+          echo "Fecha local (America/Santiago): ${TODAY}"
+          echo "Archivo esperado: ${CSV_PATH}"
+          echo "today=${TODAY}" >> "$GITHUB_OUTPUT"
+          echo "csv_path=${CSV_PATH}" >> "$GITHUB_OUTPUT"
+
+          if [ "${{ github.event_name }}" = "schedule" ] && [[ "${TODAY}" > "${END_DATE}" ]]; then
+            echo "Fecha ${TODAY} posterior al límite ${END_DATE}. Omitiendo ejecución programada."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ -f "${CSV_PATH}" ]; then
+            echo "El archivo ${CSV_PATH} ya existe. Se omite la ejecución de fetch_trends.py."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        if: steps.check.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "modulo_b_tnt/requirements.txt"
+
+      - name: Install dependencies
+        if: steps.check.outputs.should_run == 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r modulo_b_tnt/requirements.txt
+
+      - name: Run Google Trends fetcher
+        if: steps.check.outputs.should_run == 'true'
+        run: python modulo_b_tnt/fetch_trends.py
+
+      - name: Commit and push daily data
+        if: steps.check.outputs.should_run == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add modulo_b_tnt/data/
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios para commitear."
+            exit 0
+          fi
+
+          git commit -m "chore(modulo-b): datos diarios trends"
+          git pull --rebase origin main
+          git push
