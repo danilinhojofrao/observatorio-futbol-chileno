@@ -40,6 +40,8 @@ MANIFEST
 # Logs y temporales de ejecución
 logs/
 *.log
+.wiki_cache/
+audit_*_results.json
 
 # Tests, linters y type-checkers
 .pytest_cache/
