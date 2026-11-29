@@ -31,6 +31,12 @@ VALID_SURFACES: frozenset[str] = frozenset(
     {"cesped_natural", "cesped_sintetico", "hibrido", "desconocido"}
 )
 
+# Overrides manuales verificados para estadios sin campo superficie en Wikipedia/Wikidata
+MANUAL_SURFACE_OVERRIDES: dict[str, str] = {
+    "Estadio Monumental David Arellano": "cesped_natural",
+    "Estadio Municipal Nelson Rojas": "cesped_natural",
+}
+
 STADIUM_WIKI_TITLES: dict[str, str] = {
     "Estadio Bicentenario Francisco Sánchez Rumoroso": "Estadio Francisco Sánchez Rumoroso",
     "Estadio Bicentenario Municipal Germán Becker": "Estadio Municipal Germán Becker",
@@ -296,6 +302,8 @@ def enrich_estadios() -> pd.DataFrame:
             sup_labels.get(wd_sup_qids.get(qid, "")) if qid else None,
             info["body_sup"],
         )
+        if sup == "desconocido" and st in MANUAL_SURFACE_OVERRIDES:
+            sup = MANUAL_SURFACE_OVERRIDES[st]
         capacidades.append(cap)
         superficies.append(sup)
         logger.info(
