@@ -31,6 +31,17 @@ from ingest_wikipedia import (
 PARQUET_PATH = DATA_DIR / "partidos_chile_2016_2026.parquet"
 CSV_PATH = DATA_DIR / "partidos_chile_2016_2026.csv"
 STADIUMS_CSV_PATH = DATA_DIR / "estadios_chile.csv"
+CLASICOS_CSV_PATH = DATA_DIR / "clasicos_chile.csv"
+
+VALID_SURFACES = {"cesped_natural", "cesped_sintetico", "hibrido", "desconocido"}
+VALID_RIVALRY_TYPES = {
+    "superclasico",
+    "clasico_universitario",
+    "regional",
+    "colonia",
+    "metropolitano",
+    "historico",
+}
 
 
 @pytest.fixture(scope="module")
@@ -117,13 +128,51 @@ def test_attendance_and_closed_doors_consistency(partidos_df: pd.DataFrame) -> N
 
 
 def test_estadios_geographic_catalog(estadios_df: pd.DataFrame) -> None:
-    expected_geo_cols = ["estadio", "ciudad", "latitud", "longitud", "altitud_msnm"]
+    expected_geo_cols = [
+        "estadio",
+        "ciudad",
+        "latitud",
+        "longitud",
+        "altitud_msnm",
+        "capacidad",
+        "superficie",
+    ]
     assert list(estadios_df.columns) == expected_geo_cols
     assert estadios_df["estadio"].is_unique
-    assert estadios_df.notna().all().all(), "Hay valores nulos en estadios_chile.csv"
+    core_cols = ["estadio", "ciudad", "latitud", "longitud", "altitud_msnm", "superficie"]
+    assert estadios_df[core_cols].notna().all().all(), "Hay valores nulos en columnas obligatorias de estadios_chile.csv"
     assert estadios_df["latitud"].between(-56.0, -17.0).all(), "Latitudes fuera de Chile"
     assert estadios_df["longitud"].between(-76.0, -66.0).all(), "Longitudes fuera de Chile"
     assert estadios_df["altitud_msnm"].between(0, 4500).all(), "Altitudes fuera de rango esperado"
+    cap_non_null = estadios_df["capacidad"].dropna()
+    assert (cap_non_null == cap_non_null.astype(int)).all(), "capacidad debe ser entera"
+    assert cap_non_null.between(500, 100000).all(), "capacidad fuera de rango esperado"
+    assert set(estadios_df["superficie"].unique()).issubset(VALID_SURFACES), "superficie fuera de valores permitidos"
+
+
+def test_clasicos_seed_catalog(partidos_df: pd.DataFrame) -> None:
+    assert CLASICOS_CSV_PATH.exists(), f"No existe {CLASICOS_CSV_PATH}"
+    df = pd.read_csv(CLASICOS_CSV_PATH, keep_default_na=True)
+    expected_cols = ["equipo_a", "equipo_b", "nombre_clasico", "tipo", "intensidad", "notas"]
+    assert list(df.columns) == expected_cols
+    assert len(df) >= 20
+
+    active_38_teams = set(partidos_df["equipo_local"]) | set(partidos_df["equipo_visita"])
+    assert len(active_38_teams) == 38
+
+    for col in ("equipo_a", "equipo_b"):
+        teams = set(df[col])
+        assert teams.issubset(CANONICAL_TEAMS), f"Equipos fuera de catalogs.py en {col}: {teams - CANONICAL_TEAMS}"
+        assert teams.issubset(active_38_teams), f"Equipos fuera de los 38 activos en {col}: {teams - active_38_teams}"
+
+    assert (df["equipo_a"] != df["equipo_b"]).all(), "No puede haber un clásico de un equipo consigo mismo"
+
+    unordered_pairs = [frozenset((a, b)) for a, b in zip(df["equipo_a"], df["equipo_b"])]
+    assert len(unordered_pairs) == len(set(unordered_pairs)), "Existen pares duplicados (A-B / B-A) en clasicos_chile.csv"
+
+    assert set(df["tipo"].unique()).issubset(VALID_RIVALRY_TYPES), "Valores inválidos en columna tipo"
+    assert df["intensidad"].isna().all(), "La columna intensidad debe quedar vacía para llenado manual"
+    assert df["nombre_clasico"].notna().all() and df["notas"].notna().all()
 
 
 def test_completeness_report_by_tournament(partidos_df: pd.DataFrame) -> None:
