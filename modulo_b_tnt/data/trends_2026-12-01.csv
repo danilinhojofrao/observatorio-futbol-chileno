@@ -1,0 +1,921 @@
+fecha_dato,fecha_extraccion,canasta,termino,indice_interes,es_parcial
+2026-09-01,2026-12-01T14:16:23-03:00,control,Disney Plus,32,False
+2026-09-02,2026-12-01T14:16:23-03:00,control,Disney Plus,36,False
+2026-09-03,2026-12-01T14:16:23-03:00,control,Disney Plus,40,False
+2026-09-04,2026-12-01T14:16:23-03:00,control,Disney Plus,41,False
+2026-09-05,2026-12-01T14:16:23-03:00,control,Disney Plus,55,False
+2026-09-06,2026-12-01T14:16:23-03:00,control,Disney Plus,54,False
+2026-09-07,2026-12-01T14:16:23-03:00,control,Disney Plus,30,False
+2026-09-08,2026-12-01T14:16:23-03:00,control,Disney Plus,59,False
+2026-09-09,2026-12-01T14:16:23-03:00,control,Disney Plus,48,False
+2026-09-10,2026-12-01T14:16:23-03:00,control,Disney Plus,35,False
+2026-09-11,2026-12-01T14:16:23-03:00,control,Disney Plus,26,False
+2026-09-12,2026-12-01T14:16:23-03:00,control,Disney Plus,52,False
+2026-09-13,2026-12-01T14:16:23-03:00,control,Disney Plus,50,False
+2026-09-14,2026-12-01T14:16:23-03:00,control,Disney Plus,23,False
+2026-09-15,2026-12-01T14:16:23-03:00,control,Disney Plus,24,False
+2026-09-16,2026-12-01T14:16:23-03:00,control,Disney Plus,37,False
+2026-09-17,2026-12-01T14:16:23-03:00,control,Disney Plus,33,False
+2026-09-18,2026-12-01T14:16:23-03:00,control,Disney Plus,49,False
+2026-09-19,2026-12-01T14:16:23-03:00,control,Disney Plus,58,False
+2026-09-20,2026-12-01T14:16:23-03:00,control,Disney Plus,82,False
+2026-09-21,2026-12-01T14:16:23-03:00,control,Disney Plus,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,control,Disney Plus,22,False
+2026-09-23,2026-12-01T14:16:23-03:00,control,Disney Plus,28,False
+2026-09-24,2026-12-01T14:16:23-03:00,control,Disney Plus,37,False
+2026-09-25,2026-12-01T14:16:23-03:00,control,Disney Plus,29,False
+2026-09-26,2026-12-01T14:16:23-03:00,control,Disney Plus,39,False
+2026-09-27,2026-12-01T14:16:23-03:00,control,Disney Plus,39,False
+2026-09-28,2026-12-01T14:16:23-03:00,control,Disney Plus,23,False
+2026-09-29,2026-12-01T14:16:23-03:00,control,Disney Plus,30,False
+2026-09-30,2026-12-01T14:16:23-03:00,control,Disney Plus,35,False
+2026-10-01,2026-12-01T14:16:23-03:00,control,Disney Plus,48,False
+2026-10-02,2026-12-01T14:16:23-03:00,control,Disney Plus,41,False
+2026-10-03,2026-12-01T14:16:23-03:00,control,Disney Plus,67,False
+2026-10-04,2026-12-01T14:16:23-03:00,control,Disney Plus,58,False
+2026-10-05,2026-12-01T14:16:23-03:00,control,Disney Plus,32,False
+2026-10-06,2026-12-01T14:16:23-03:00,control,Disney Plus,44,False
+2026-10-07,2026-12-01T14:16:23-03:00,control,Disney Plus,45,False
+2026-10-08,2026-12-01T14:16:23-03:00,control,Disney Plus,34,False
+2026-10-09,2026-12-01T14:16:23-03:00,control,Disney Plus,43,False
+2026-10-10,2026-12-01T14:16:23-03:00,control,Disney Plus,63,False
+2026-10-11,2026-12-01T14:16:23-03:00,control,Disney Plus,62,False
+2026-10-12,2026-12-01T14:16:23-03:00,control,Disney Plus,63,False
+2026-10-13,2026-12-01T14:16:23-03:00,control,Disney Plus,59,False
+2026-10-14,2026-12-01T14:16:23-03:00,control,Disney Plus,58,False
+2026-10-15,2026-12-01T14:16:23-03:00,control,Disney Plus,48,False
+2026-10-16,2026-12-01T14:16:23-03:00,control,Disney Plus,45,False
+2026-10-17,2026-12-01T14:16:23-03:00,control,Disney Plus,52,False
+2026-10-18,2026-12-01T14:16:23-03:00,control,Disney Plus,49,False
+2026-10-19,2026-12-01T14:16:23-03:00,control,Disney Plus,40,False
+2026-10-20,2026-12-01T14:16:23-03:00,control,Disney Plus,98,False
+2026-10-21,2026-12-01T14:16:23-03:00,control,Disney Plus,64,False
+2026-10-22,2026-12-01T14:16:23-03:00,control,Disney Plus,45,False
+2026-10-23,2026-12-01T14:16:23-03:00,control,Disney Plus,53,False
+2026-10-24,2026-12-01T14:16:23-03:00,control,Disney Plus,51,False
+2026-10-25,2026-12-01T14:16:23-03:00,control,Disney Plus,82,False
+2026-10-26,2026-12-01T14:16:23-03:00,control,Disney Plus,45,False
+2026-10-27,2026-12-01T14:16:23-03:00,control,Disney Plus,36,False
+2026-10-28,2026-12-01T14:16:23-03:00,control,Disney Plus,47,False
+2026-10-29,2026-12-01T14:16:23-03:00,control,Disney Plus,42,False
+2026-10-30,2026-12-01T14:16:23-03:00,control,Disney Plus,36,False
+2026-10-31,2026-12-01T14:16:23-03:00,control,Disney Plus,58,False
+2026-11-01,2026-12-01T14:16:23-03:00,control,Disney Plus,80,False
+2026-11-02,2026-12-01T14:16:23-03:00,control,Disney Plus,33,False
+2026-11-03,2026-12-01T14:16:23-03:00,control,Disney Plus,52,False
+2026-11-04,2026-12-01T14:16:23-03:00,control,Disney Plus,46,False
+2026-11-05,2026-12-01T14:16:23-03:00,control,Disney Plus,37,False
+2026-11-06,2026-12-01T14:16:23-03:00,control,Disney Plus,44,False
+2026-11-07,2026-12-01T14:16:23-03:00,control,Disney Plus,49,False
+2026-11-08,2026-12-01T14:16:23-03:00,control,Disney Plus,72,False
+2026-11-09,2026-12-01T14:16:23-03:00,control,Disney Plus,31,False
+2026-11-10,2026-12-01T14:16:23-03:00,control,Disney Plus,31,False
+2026-11-11,2026-12-01T14:16:23-03:00,control,Disney Plus,41,False
+2026-11-12,2026-12-01T14:16:23-03:00,control,Disney Plus,51,False
+2026-11-13,2026-12-01T14:16:23-03:00,control,Disney Plus,49,False
+2026-11-14,2026-12-01T14:16:23-03:00,control,Disney Plus,44,False
+2026-11-15,2026-12-01T14:16:23-03:00,control,Disney Plus,49,False
+2026-11-16,2026-12-01T14:16:23-03:00,control,Disney Plus,34,False
+2026-11-17,2026-12-01T14:16:23-03:00,control,Disney Plus,39,False
+2026-11-18,2026-12-01T14:16:23-03:00,control,Disney Plus,37,False
+2026-11-19,2026-12-01T14:16:23-03:00,control,Disney Plus,36,False
+2026-11-20,2026-12-01T14:16:23-03:00,control,Disney Plus,39,False
+2026-11-21,2026-12-01T14:16:23-03:00,control,Disney Plus,63,False
+2026-11-22,2026-12-01T14:16:23-03:00,control,Disney Plus,59,False
+2026-11-23,2026-12-01T14:16:23-03:00,control,Disney Plus,32,False
+2026-11-24,2026-12-01T14:16:23-03:00,control,Disney Plus,40,False
+2026-11-25,2026-12-01T14:16:23-03:00,control,Disney Plus,41,False
+2026-11-26,2026-12-01T14:16:23-03:00,control,Disney Plus,36,False
+2026-11-27,2026-12-01T14:16:23-03:00,control,Disney Plus,38,False
+2026-11-28,2026-12-01T14:16:23-03:00,control,Disney Plus,58,False
+2026-11-29,2026-12-01T14:16:23-03:00,control,Disney Plus,53,False
+2026-11-30,2026-12-01T14:16:23-03:00,control,Disney Plus,33,False
+2026-12-01,2026-12-01T14:16:23-03:00,control,Disney Plus,28,True
+2026-09-01,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-02,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-03,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-05,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-06,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-07,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-09,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-11,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-12,2026-12-01T14:16:23-03:00,control,Paramount Plus,10,False
+2026-09-13,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-14,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-15,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-16,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-17,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-18,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-19,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-23,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-24,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-25,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-26,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-27,2026-12-01T14:16:23-03:00,control,Paramount Plus,15,False
+2026-09-28,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-09-30,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-01,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,control,Paramount Plus,9,False
+2026-10-04,2026-12-01T14:16:23-03:00,control,Paramount Plus,9,False
+2026-10-05,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-10-07,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-08,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,control,Paramount Plus,11,False
+2026-10-11,2026-12-01T14:16:23-03:00,control,Paramount Plus,8,False
+2026-10-12,2026-12-01T14:16:23-03:00,control,Paramount Plus,10,False
+2026-10-13,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-16,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-17,2026-12-01T14:16:23-03:00,control,Paramount Plus,8,False
+2026-10-18,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-19,2026-12-01T14:16:23-03:00,control,Paramount Plus,6,False
+2026-10-20,2026-12-01T14:16:23-03:00,control,Paramount Plus,13,False
+2026-10-21,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-22,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-23,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-10-24,2026-12-01T14:16:23-03:00,control,Paramount Plus,23,False
+2026-10-25,2026-12-01T14:16:23-03:00,control,Paramount Plus,34,False
+2026-10-26,2026-12-01T14:16:23-03:00,control,Paramount Plus,9,False
+2026-10-27,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,control,Paramount Plus,6,False
+2026-10-29,2026-12-01T14:16:23-03:00,control,Paramount Plus,8,False
+2026-10-30,2026-12-01T14:16:23-03:00,control,Paramount Plus,11,False
+2026-10-31,2026-12-01T14:16:23-03:00,control,Paramount Plus,9,False
+2026-11-01,2026-12-01T14:16:23-03:00,control,Paramount Plus,13,False
+2026-11-02,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-11-03,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-11-04,2026-12-01T14:16:23-03:00,control,Paramount Plus,9,False
+2026-11-05,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-06,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-11-07,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-08,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-09,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,control,Paramount Plus,11,False
+2026-11-13,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-14,2026-12-01T14:16:23-03:00,control,Paramount Plus,10,False
+2026-11-15,2026-12-01T14:16:23-03:00,control,Paramount Plus,13,False
+2026-11-16,2026-12-01T14:16:23-03:00,control,Paramount Plus,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,control,Paramount Plus,4,False
+2026-11-18,2026-12-01T14:16:23-03:00,control,Paramount Plus,4,False
+2026-11-19,2026-12-01T14:16:23-03:00,control,Paramount Plus,4,False
+2026-11-20,2026-12-01T14:16:23-03:00,control,Paramount Plus,6,False
+2026-11-21,2026-12-01T14:16:23-03:00,control,Paramount Plus,12,False
+2026-11-22,2026-12-01T14:16:23-03:00,control,Paramount Plus,7,False
+2026-11-23,2026-12-01T14:16:23-03:00,control,Paramount Plus,5,False
+2026-11-24,2026-12-01T14:16:23-03:00,control,Paramount Plus,5,False
+2026-11-25,2026-12-01T14:16:23-03:00,control,Paramount Plus,3,False
+2026-11-26,2026-12-01T14:16:23-03:00,control,Paramount Plus,3,False
+2026-11-27,2026-12-01T14:16:23-03:00,control,Paramount Plus,5,False
+2026-11-28,2026-12-01T14:16:23-03:00,control,Paramount Plus,6,False
+2026-11-29,2026-12-01T14:16:23-03:00,control,Paramount Plus,6,False
+2026-11-30,2026-12-01T14:16:23-03:00,control,Paramount Plus,5,False
+2026-12-01,2026-12-01T14:16:23-03:00,control,Paramount Plus,4,True
+2026-09-01,2026-12-01T14:16:23-03:00,control,Prime Video,47,False
+2026-09-02,2026-12-01T14:16:23-03:00,control,Prime Video,37,False
+2026-09-03,2026-12-01T14:16:23-03:00,control,Prime Video,41,False
+2026-09-04,2026-12-01T14:16:23-03:00,control,Prime Video,40,False
+2026-09-05,2026-12-01T14:16:23-03:00,control,Prime Video,55,False
+2026-09-06,2026-12-01T14:16:23-03:00,control,Prime Video,60,False
+2026-09-07,2026-12-01T14:16:23-03:00,control,Prime Video,47,False
+2026-09-08,2026-12-01T14:16:23-03:00,control,Prime Video,44,False
+2026-09-09,2026-12-01T14:16:23-03:00,control,Prime Video,44,False
+2026-09-10,2026-12-01T14:16:23-03:00,control,Prime Video,40,False
+2026-09-11,2026-12-01T14:16:23-03:00,control,Prime Video,47,False
+2026-09-12,2026-12-01T14:16:23-03:00,control,Prime Video,48,False
+2026-09-13,2026-12-01T14:16:23-03:00,control,Prime Video,56,False
+2026-09-14,2026-12-01T14:16:23-03:00,control,Prime Video,46,False
+2026-09-15,2026-12-01T14:16:23-03:00,control,Prime Video,31,False
+2026-09-16,2026-12-01T14:16:23-03:00,control,Prime Video,39,False
+2026-09-17,2026-12-01T14:16:23-03:00,control,Prime Video,51,False
+2026-09-18,2026-12-01T14:16:23-03:00,control,Prime Video,54,False
+2026-09-19,2026-12-01T14:16:23-03:00,control,Prime Video,75,False
+2026-09-20,2026-12-01T14:16:23-03:00,control,Prime Video,78,False
+2026-09-21,2026-12-01T14:16:23-03:00,control,Prime Video,56,False
+2026-09-22,2026-12-01T14:16:23-03:00,control,Prime Video,40,False
+2026-09-23,2026-12-01T14:16:23-03:00,control,Prime Video,44,False
+2026-09-24,2026-12-01T14:16:23-03:00,control,Prime Video,46,False
+2026-09-25,2026-12-01T14:16:23-03:00,control,Prime Video,49,False
+2026-09-26,2026-12-01T14:16:23-03:00,control,Prime Video,54,False
+2026-09-27,2026-12-01T14:16:23-03:00,control,Prime Video,73,False
+2026-09-28,2026-12-01T14:16:23-03:00,control,Prime Video,50,False
+2026-09-29,2026-12-01T14:16:23-03:00,control,Prime Video,46,False
+2026-09-30,2026-12-01T14:16:23-03:00,control,Prime Video,67,False
+2026-10-01,2026-12-01T14:16:23-03:00,control,Prime Video,51,False
+2026-10-02,2026-12-01T14:16:23-03:00,control,Prime Video,68,False
+2026-10-03,2026-12-01T14:16:23-03:00,control,Prime Video,80,False
+2026-10-04,2026-12-01T14:16:23-03:00,control,Prime Video,88,False
+2026-10-05,2026-12-01T14:16:23-03:00,control,Prime Video,44,False
+2026-10-06,2026-12-01T14:16:23-03:00,control,Prime Video,54,False
+2026-10-07,2026-12-01T14:16:23-03:00,control,Prime Video,52,False
+2026-10-08,2026-12-01T14:16:23-03:00,control,Prime Video,45,False
+2026-10-09,2026-12-01T14:16:23-03:00,control,Prime Video,55,False
+2026-10-10,2026-12-01T14:16:23-03:00,control,Prime Video,77,False
+2026-10-11,2026-12-01T14:16:23-03:00,control,Prime Video,86,False
+2026-10-12,2026-12-01T14:16:23-03:00,control,Prime Video,97,False
+2026-10-13,2026-12-01T14:16:23-03:00,control,Prime Video,58,False
+2026-10-14,2026-12-01T14:16:23-03:00,control,Prime Video,62,False
+2026-10-15,2026-12-01T14:16:23-03:00,control,Prime Video,66,False
+2026-10-16,2026-12-01T14:16:23-03:00,control,Prime Video,67,False
+2026-10-17,2026-12-01T14:16:23-03:00,control,Prime Video,84,False
+2026-10-18,2026-12-01T14:16:23-03:00,control,Prime Video,85,False
+2026-10-19,2026-12-01T14:16:23-03:00,control,Prime Video,51,False
+2026-10-20,2026-12-01T14:16:23-03:00,control,Prime Video,69,False
+2026-10-21,2026-12-01T14:16:23-03:00,control,Prime Video,69,False
+2026-10-22,2026-12-01T14:16:23-03:00,control,Prime Video,61,False
+2026-10-23,2026-12-01T14:16:23-03:00,control,Prime Video,55,False
+2026-10-24,2026-12-01T14:16:23-03:00,control,Prime Video,77,False
+2026-10-25,2026-12-01T14:16:23-03:00,control,Prime Video,96,False
+2026-10-26,2026-12-01T14:16:23-03:00,control,Prime Video,51,False
+2026-10-27,2026-12-01T14:16:23-03:00,control,Prime Video,55,False
+2026-10-28,2026-12-01T14:16:23-03:00,control,Prime Video,58,False
+2026-10-29,2026-12-01T14:16:23-03:00,control,Prime Video,52,False
+2026-10-30,2026-12-01T14:16:23-03:00,control,Prime Video,50,False
+2026-10-31,2026-12-01T14:16:23-03:00,control,Prime Video,76,False
+2026-11-01,2026-12-01T14:16:23-03:00,control,Prime Video,81,False
+2026-11-02,2026-12-01T14:16:23-03:00,control,Prime Video,55,False
+2026-11-03,2026-12-01T14:16:23-03:00,control,Prime Video,61,False
+2026-11-04,2026-12-01T14:16:23-03:00,control,Prime Video,57,False
+2026-11-05,2026-12-01T14:16:23-03:00,control,Prime Video,51,False
+2026-11-06,2026-12-01T14:16:23-03:00,control,Prime Video,50,False
+2026-11-07,2026-12-01T14:16:23-03:00,control,Prime Video,70,False
+2026-11-08,2026-12-01T14:16:23-03:00,control,Prime Video,72,False
+2026-11-09,2026-12-01T14:16:23-03:00,control,Prime Video,58,False
+2026-11-10,2026-12-01T14:16:23-03:00,control,Prime Video,60,False
+2026-11-11,2026-12-01T14:16:23-03:00,control,Prime Video,59,False
+2026-11-12,2026-12-01T14:16:23-03:00,control,Prime Video,61,False
+2026-11-13,2026-12-01T14:16:23-03:00,control,Prime Video,58,False
+2026-11-14,2026-12-01T14:16:23-03:00,control,Prime Video,72,False
+2026-11-15,2026-12-01T14:16:23-03:00,control,Prime Video,100,False
+2026-11-16,2026-12-01T14:16:23-03:00,control,Prime Video,63,False
+2026-11-17,2026-12-01T14:16:23-03:00,control,Prime Video,59,False
+2026-11-18,2026-12-01T14:16:23-03:00,control,Prime Video,59,False
+2026-11-19,2026-12-01T14:16:23-03:00,control,Prime Video,62,False
+2026-11-20,2026-12-01T14:16:23-03:00,control,Prime Video,61,False
+2026-11-21,2026-12-01T14:16:23-03:00,control,Prime Video,76,False
+2026-11-22,2026-12-01T14:16:23-03:00,control,Prime Video,84,False
+2026-11-23,2026-12-01T14:16:23-03:00,control,Prime Video,66,False
+2026-11-24,2026-12-01T14:16:23-03:00,control,Prime Video,58,False
+2026-11-25,2026-12-01T14:16:23-03:00,control,Prime Video,54,False
+2026-11-26,2026-12-01T14:16:23-03:00,control,Prime Video,56,False
+2026-11-27,2026-12-01T14:16:23-03:00,control,Prime Video,53,False
+2026-11-28,2026-12-01T14:16:23-03:00,control,Prime Video,65,False
+2026-11-29,2026-12-01T14:16:23-03:00,control,Prime Video,71,False
+2026-11-30,2026-12-01T14:16:23-03:00,control,Prime Video,52,False
+2026-12-01,2026-12-01T14:16:23-03:00,control,Prime Video,50,True
+2026-09-01,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-02,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-03,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-05,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-06,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-07,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-09,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-11,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-12,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-13,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-14,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-15,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-16,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-17,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-18,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-19,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-23,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-24,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-25,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-26,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-27,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-28,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-09-30,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-01,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-04,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-05,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-07,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-08,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-11,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-12,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-13,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-16,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-17,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-18,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-19,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-20,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-21,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-22,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-23,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-24,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,2,False
+2026-10-25,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-26,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,2,False
+2026-10-27,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-29,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-30,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-10-31,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-01,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-02,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-03,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-04,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,2,False
+2026-11-05,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-06,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-07,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-08,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-09,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-13,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-14,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-15,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-16,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-18,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-19,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-20,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-21,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-22,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-23,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-24,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-25,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-26,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-27,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,False
+2026-11-28,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-29,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-11-30,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,1,False
+2026-12-01,2026-12-01T14:16:23-03:00,sustitucion,IPTV Chile,0,True
+2026-09-01,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-09-02,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-09-03,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-09-04,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,7,False
+2026-09-05,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-09-06,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,16,False
+2026-09-07,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-09-09,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-09-10,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-09-11,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-09-12,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,9,False
+2026-09-13,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,23,False
+2026-09-14,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-09-15,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,7,False
+2026-09-16,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,11,False
+2026-09-17,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-09-18,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,4,False
+2026-09-19,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,20,False
+2026-09-20,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,32,False
+2026-09-21,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,18,False
+2026-09-23,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,9,False
+2026-09-24,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-09-25,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-09-26,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,17,False
+2026-09-27,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,13,False
+2026-09-28,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-09-29,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,9,False
+2026-09-30,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-10-01,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,4,False
+2026-10-02,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,4,False
+2026-10-03,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-10-04,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-10-05,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-10-06,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,11,False
+2026-10-07,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,14,False
+2026-10-08,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-10-10,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,12,False
+2026-10-11,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,13,False
+2026-10-12,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-10-13,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,7,False
+2026-10-14,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-10-15,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-10-16,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-10-17,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,12,False
+2026-10-18,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-10-19,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-10-20,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,23,False
+2026-10-21,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,8,False
+2026-10-22,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-10-23,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-10-24,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-10-25,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,37,False
+2026-10-26,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,7,False
+2026-10-27,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-10-29,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-10-30,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,7,False
+2026-10-31,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-11-01,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,18,False
+2026-11-02,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,4,False
+2026-11-03,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-11-04,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-11-05,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-11-06,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-11-07,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,6,False
+2026-11-08,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,34,False
+2026-11-09,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-11-10,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-11-13,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,9,False
+2026-11-14,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,13,False
+2026-11-15,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,10,False
+2026-11-16,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,5,False
+2026-11-18,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-11-19,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,1,False
+2026-11-20,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-11-21,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,14,False
+2026-11-22,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,14,False
+2026-11-23,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,1,False
+2026-11-24,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,4,False
+2026-11-25,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-11-26,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-11-27,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,2,False
+2026-11-28,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,9,False
+2026-11-29,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,11,False
+2026-11-30,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,3,False
+2026-12-01,2026-12-01T14:16:23-03:00,sustitucion,fútbol libre,1,True
+2026-09-01,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-09-02,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-09-03,2026-12-01T14:16:23-03:00,sustitucion,roja directa,4,False
+2026-09-04,2026-12-01T14:16:23-03:00,sustitucion,roja directa,11,False
+2026-09-05,2026-12-01T14:16:23-03:00,sustitucion,roja directa,14,False
+2026-09-06,2026-12-01T14:16:23-03:00,sustitucion,roja directa,32,False
+2026-09-07,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-09-08,2026-12-01T14:16:23-03:00,sustitucion,roja directa,13,False
+2026-09-09,2026-12-01T14:16:23-03:00,sustitucion,roja directa,11,False
+2026-09-10,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-09-11,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-09-12,2026-12-01T14:16:23-03:00,sustitucion,roja directa,24,False
+2026-09-13,2026-12-01T14:16:23-03:00,sustitucion,roja directa,49,False
+2026-09-14,2026-12-01T14:16:23-03:00,sustitucion,roja directa,4,False
+2026-09-15,2026-12-01T14:16:23-03:00,sustitucion,roja directa,9,False
+2026-09-16,2026-12-01T14:16:23-03:00,sustitucion,roja directa,12,False
+2026-09-17,2026-12-01T14:16:23-03:00,sustitucion,roja directa,7,False
+2026-09-18,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-09-19,2026-12-01T14:16:23-03:00,sustitucion,roja directa,21,False
+2026-09-20,2026-12-01T14:16:23-03:00,sustitucion,roja directa,29,False
+2026-09-21,2026-12-01T14:16:23-03:00,sustitucion,roja directa,16,False
+2026-09-22,2026-12-01T14:16:23-03:00,sustitucion,roja directa,52,False
+2026-09-23,2026-12-01T14:16:23-03:00,sustitucion,roja directa,25,False
+2026-09-24,2026-12-01T14:16:23-03:00,sustitucion,roja directa,12,False
+2026-09-25,2026-12-01T14:16:23-03:00,sustitucion,roja directa,15,False
+2026-09-26,2026-12-01T14:16:23-03:00,sustitucion,roja directa,22,False
+2026-09-27,2026-12-01T14:16:23-03:00,sustitucion,roja directa,26,False
+2026-09-28,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-09-29,2026-12-01T14:16:23-03:00,sustitucion,roja directa,16,False
+2026-09-30,2026-12-01T14:16:23-03:00,sustitucion,roja directa,12,False
+2026-10-01,2026-12-01T14:16:23-03:00,sustitucion,roja directa,5,False
+2026-10-02,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-10-03,2026-12-01T14:16:23-03:00,sustitucion,roja directa,8,False
+2026-10-04,2026-12-01T14:16:23-03:00,sustitucion,roja directa,9,False
+2026-10-05,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-10-06,2026-12-01T14:16:23-03:00,sustitucion,roja directa,28,False
+2026-10-07,2026-12-01T14:16:23-03:00,sustitucion,roja directa,42,False
+2026-10-08,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-10-09,2026-12-01T14:16:23-03:00,sustitucion,roja directa,5,False
+2026-10-10,2026-12-01T14:16:23-03:00,sustitucion,roja directa,21,False
+2026-10-11,2026-12-01T14:16:23-03:00,sustitucion,roja directa,35,False
+2026-10-12,2026-12-01T14:16:23-03:00,sustitucion,roja directa,19,False
+2026-10-13,2026-12-01T14:16:23-03:00,sustitucion,roja directa,14,False
+2026-10-14,2026-12-01T14:16:23-03:00,sustitucion,roja directa,19,False
+2026-10-15,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-10-16,2026-12-01T14:16:23-03:00,sustitucion,roja directa,7,False
+2026-10-17,2026-12-01T14:16:23-03:00,sustitucion,roja directa,25,False
+2026-10-18,2026-12-01T14:16:23-03:00,sustitucion,roja directa,17,False
+2026-10-19,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-10-20,2026-12-01T14:16:23-03:00,sustitucion,roja directa,51,False
+2026-10-21,2026-12-01T14:16:23-03:00,sustitucion,roja directa,20,False
+2026-10-22,2026-12-01T14:16:23-03:00,sustitucion,roja directa,8,False
+2026-10-23,2026-12-01T14:16:23-03:00,sustitucion,roja directa,9,False
+2026-10-24,2026-12-01T14:16:23-03:00,sustitucion,roja directa,23,False
+2026-10-25,2026-12-01T14:16:23-03:00,sustitucion,roja directa,89,False
+2026-10-26,2026-12-01T14:16:23-03:00,sustitucion,roja directa,18,False
+2026-10-27,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-10-28,2026-12-01T14:16:23-03:00,sustitucion,roja directa,8,False
+2026-10-29,2026-12-01T14:16:23-03:00,sustitucion,roja directa,5,False
+2026-10-30,2026-12-01T14:16:23-03:00,sustitucion,roja directa,15,False
+2026-10-31,2026-12-01T14:16:23-03:00,sustitucion,roja directa,16,False
+2026-11-01,2026-12-01T14:16:23-03:00,sustitucion,roja directa,65,False
+2026-11-02,2026-12-01T14:16:23-03:00,sustitucion,roja directa,8,False
+2026-11-03,2026-12-01T14:16:23-03:00,sustitucion,roja directa,9,False
+2026-11-04,2026-12-01T14:16:23-03:00,sustitucion,roja directa,10,False
+2026-11-05,2026-12-01T14:16:23-03:00,sustitucion,roja directa,14,False
+2026-11-06,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-11-07,2026-12-01T14:16:23-03:00,sustitucion,roja directa,11,False
+2026-11-08,2026-12-01T14:16:23-03:00,sustitucion,roja directa,100,False
+2026-11-09,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-11-10,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-11-11,2026-12-01T14:16:23-03:00,sustitucion,roja directa,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-11-13,2026-12-01T14:16:23-03:00,sustitucion,roja directa,23,False
+2026-11-14,2026-12-01T14:16:23-03:00,sustitucion,roja directa,34,False
+2026-11-15,2026-12-01T14:16:23-03:00,sustitucion,roja directa,26,False
+2026-11-16,2026-12-01T14:16:23-03:00,sustitucion,roja directa,3,False
+2026-11-17,2026-12-01T14:16:23-03:00,sustitucion,roja directa,11,False
+2026-11-18,2026-12-01T14:16:23-03:00,sustitucion,roja directa,7,False
+2026-11-19,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-11-20,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-11-21,2026-12-01T14:16:23-03:00,sustitucion,roja directa,42,False
+2026-11-22,2026-12-01T14:16:23-03:00,sustitucion,roja directa,33,False
+2026-11-23,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,False
+2026-11-24,2026-12-01T14:16:23-03:00,sustitucion,roja directa,10,False
+2026-11-25,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-11-26,2026-12-01T14:16:23-03:00,sustitucion,roja directa,4,False
+2026-11-27,2026-12-01T14:16:23-03:00,sustitucion,roja directa,6,False
+2026-11-28,2026-12-01T14:16:23-03:00,sustitucion,roja directa,20,False
+2026-11-29,2026-12-01T14:16:23-03:00,sustitucion,roja directa,28,False
+2026-11-30,2026-12-01T14:16:23-03:00,sustitucion,roja directa,9,False
+2026-12-01,2026-12-01T14:16:23-03:00,sustitucion,roja directa,2,True
+2026-09-01,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-02,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-03,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-05,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-06,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-07,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-09,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-11,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-12,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-13,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-14,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-15,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-16,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-17,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-18,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-19,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-23,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-24,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-25,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-26,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-27,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-28,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-09-30,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-01,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-04,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-05,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-07,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-08,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-11,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-12,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-13,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-16,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-17,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-18,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-19,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-20,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-21,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-22,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-23,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-24,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-25,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-26,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-27,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-29,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-30,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-10-31,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-01,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-02,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-03,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-04,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-05,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-06,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-07,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-08,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-09,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-13,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-14,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-15,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-16,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-18,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-19,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,0,False
+2026-11-20,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-21,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-22,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-23,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-24,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-25,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-26,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-27,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-28,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-29,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-11-30,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,False
+2026-12-01,2026-12-01T14:16:23-03:00,tratamiento,HBO Black Friday,1,True
+2026-09-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-09-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,8,False
+2026-09-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,11,False
+2026-09-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-09-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,20,False
+2026-09-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,6,False
+2026-09-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,11,False
+2026-09-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,10,False
+2026-09-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,10,False
+2026-09-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,11,False
+2026-09-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,20,False
+2026-09-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-09-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,8,False
+2026-09-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-09-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-09-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,10,False
+2026-09-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,35,False
+2026-09-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,17,False
+2026-09-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,8,False
+2026-09-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,17,False
+2026-09-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-09-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,14,False
+2026-09-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-09-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-10-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,19,False
+2026-10-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-10-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,26,False
+2026-10-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-10-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-10-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,22,False
+2026-10-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,22,False
+2026-10-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,14,False
+2026-10-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,14,False
+2026-10-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,11,False
+2026-10-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-10-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,12,False
+2026-10-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-10-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-10-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,10,False
+2026-10-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,32,False
+2026-10-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,23,False
+2026-10-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,10,False
+2026-10-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,14,False
+2026-10-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-10-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,16,False
+2026-10-31,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-11-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,47,False
+2026-11-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-11-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,7,False
+2026-11-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-11-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-11-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-11-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-11-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,100,False
+2026-11-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-11-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-11-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,9,False
+2026-11-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,25,False
+2026-11-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,41,False
+2026-11-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,5,False
+2026-11-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,5,False
+2026-11-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,6,False
+2026-11-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,8,False
+2026-11-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,48,False
+2026-11-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,31,False
+2026-11-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,4,False
+2026-11-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,5,False
+2026-11-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,16,False
+2026-11-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,14,False
+2026-11-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,11,False
+2026-11-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,13,False
+2026-11-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,20,False
+2026-11-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,8,False
+2026-12-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports,5,True
+2026-09-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-09-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-10-31,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-02,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-03,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-04,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-05,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-06,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-07,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-08,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-09,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-13,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-14,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-15,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-16,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-18,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-19,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-20,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-21,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-22,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,1,False
+2026-11-23,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-24,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-25,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-26,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-27,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-28,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-29,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-11-30,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,False
+2026-12-01,2026-12-01T14:16:23-03:00,tratamiento,TNT Sports precio,0,True
+2026-09-01,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-02,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-03,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-04,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-05,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-06,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-07,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-08,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-09,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-10,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-11,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-12,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-13,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-14,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-15,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-16,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-17,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-18,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-19,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-20,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-21,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-22,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-23,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-24,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-25,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-26,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-27,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-28,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-29,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-09-30,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-01,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-02,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-03,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-04,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-05,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-06,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-07,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-08,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-09,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-10,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-11,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-12,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-13,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-14,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-15,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-16,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-17,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-18,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-19,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-20,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-21,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-22,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-23,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-24,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-25,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-26,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-27,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-28,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-29,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-30,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-10-31,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-01,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-02,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-03,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-04,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-05,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-06,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-07,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-08,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-09,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-10,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-11,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-12,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-13,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-14,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-15,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-16,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-17,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-18,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-19,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-20,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-21,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-22,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-23,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-24,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-25,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-26,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-27,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-28,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-29,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-11-30,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,False
+2026-12-01,2026-12-01T14:16:23-03:00,tratamiento,TNT promoción,0,True
