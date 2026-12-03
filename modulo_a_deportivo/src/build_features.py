@@ -30,6 +30,7 @@ DATA_DIR = MODULE_DIR / "data"
 INPUT_MATCHES = DATA_DIR / "partidos_chile_2016_2026.parquet"
 INPUT_STADIUMS = DATA_DIR / "estadios_chile.csv"
 INPUT_CLASICOS = DATA_DIR / "clasicos_chile.csv"
+INPUT_VALORES = DATA_DIR / "valores_plantel_2016_2026.csv"
 
 OUTPUT_PARQUET = DATA_DIR / "partidos_features.parquet"
 OUTPUT_CSV = DATA_DIR / "partidos_features.csv"
@@ -357,6 +358,7 @@ def build_features(
     matches_df: pd.DataFrame | None = None,
     stadiums_df: pd.DataFrame | None = None,
     clasicos_df: pd.DataFrame | None = None,
+    valores_df: pd.DataFrame | None = None,
     *,
     save: bool = True,
 ) -> pd.DataFrame:
@@ -364,6 +366,7 @@ def build_features(
     raw_matches = matches_df.copy() if matches_df is not None else pd.read_parquet(INPUT_MATCHES)
     estadios = stadiums_df.copy() if stadiums_df is not None else pd.read_csv(INPUT_STADIUMS)
     clasicos = clasicos_df.copy() if clasicos_df is not None else pd.read_csv(INPUT_CLASICOS)
+    valores = valores_df.copy() if valores_df is not None else pd.read_csv(INPUT_VALORES)
 
     # Validar que no existan estadios con superficie desconocida
     if (estadios["superficie"] == "desconocido").any():
@@ -505,11 +508,11 @@ def build_features(
     df["elo_visita_pre"] = elo_vis
     df["diff_elo_pre"] = diff_elo
 
-    # 6. Clásicos (cruce simétrico A-B / B-A)
+    # 6. Clásicos (cruce simétrico A-B / B-A; intensidad 0.0 para no clásicos)
     clasico_lookup: dict[frozenset[str], tuple[str, float]] = {}
     for row in clasicos.itertuples(index=False):
         key = frozenset((str(row.equipo_a), str(row.equipo_b)))
-        intens = float(row.intensidad) if pd.notna(row.intensidad) else np.nan
+        intens = float(row.intensidad) if pd.notna(row.intensidad) else 0.0
         clasico_lookup[key] = (str(row.tipo), intens)
 
     es_clasico = []
@@ -524,11 +527,32 @@ def build_features(
         else:
             es_clasico.append(False)
             tipo_clasico.append(pd.NA)
-            intensidad_clasico.append(np.nan)
+            intensidad_clasico.append(0.0)
 
     df["es_clasico"] = np.array(es_clasico, dtype=bool)
     df["tipo_clasico"] = pd.array(tipo_clasico, dtype="string")
     df["intensidad_clasico"] = np.array(intensidad_clasico, dtype=np.float64)
+
+    # 7. Valores de mercado de planteles (left_join por temporada y club; estrictamente > 0 o NaN)
+    valores["temporada"] = valores["temporada"].astype(str)
+    valores["valor_plantel_eur_m"] = pd.to_numeric(valores["valor_plantel_eur_m"], errors="coerce")
+    valores.loc[valores["valor_plantel_eur_m"] <= 0, "valor_plantel_eur_m"] = np.nan
+
+    val_loc = valores.rename(
+        columns={"equipo": "equipo_local", "valor_plantel_eur_m": "valor_plantel_local"}
+    )
+    val_vis = valores.rename(
+        columns={"equipo": "equipo_visita", "valor_plantel_eur_m": "valor_plantel_visita"}
+    )
+    df = df.merge(val_loc[["temporada", "equipo_local", "valor_plantel_local"]], on=["temporada", "equipo_local"], how="left")
+    df = df.merge(val_vis[["temporada", "equipo_visita", "valor_plantel_visita"]], on=["temporada", "equipo_visita"], how="left")
+
+    ratio = df["valor_plantel_local"] / df["valor_plantel_visita"]
+    df["log_ratio_valor_plantel"] = np.where(
+        df["valor_plantel_local"].notna() & df["valor_plantel_visita"].notna(),
+        np.round(np.log(ratio), 6),
+        np.nan,
+    )
 
     # Limpiar columnas auxiliares de ordenamiento
     df = df.drop(columns=["_jornada_num", "_fecha_dt", "_sort_dt", "_season_rank"])

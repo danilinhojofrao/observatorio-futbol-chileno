@@ -22,6 +22,7 @@ from build_features import (
     INPUT_CLASICOS,
     INPUT_MATCHES,
     INPUT_STADIUMS,
+    INPUT_VALORES,
     OUTPUT_CSV,
     OUTPUT_PARQUET,
     SAN_CARLOS_NAME,
@@ -29,6 +30,7 @@ from build_features import (
     compute_unified_elo,
     resolve_stadium_surface,
 )
+from catalogs import CANONICAL_TEAMS
 
 
 @pytest.fixture(scope="module")
@@ -200,8 +202,51 @@ def test_calendar_context_and_clasicos(features_df: pd.DataFrame) -> None:
     assert len(superclasicos) >= 18
     assert superclasicos["es_clasico"].all()
     assert (superclasicos["tipo_clasico"] == "superclasico").all()
+    assert (superclasicos["intensidad_clasico"] == 5.0).all()
 
-    # En la tabla clasicos_chile.csv vacía, intensidad_clasico queda nula
-    clasicos_raw = pd.read_csv(INPUT_CLASICOS)
-    if clasicos_raw["intensidad"].isna().all():
-        assert features_df["intensidad_clasico"].isna().all()
+
+def test_intensidad_clasico_continuous_range_no_nans(features_df: pd.DataFrame) -> None:
+    assert features_df["intensidad_clasico"].notna().all(), "intensidad_clasico no debe tener nulos"
+    assert features_df["intensidad_clasico"].between(0.0, 5.0).all(), "intensidad_clasico fuera de [0.0, 5.0]"
+    assert (features_df.loc[~features_df["es_clasico"], "intensidad_clasico"] == 0.0).all()
+    assert (features_df.loc[features_df["es_clasico"], "intensidad_clasico"] > 0.0).all()
+
+
+def test_same_38_clubs_no_phantoms_or_duplicates(features_df: pd.DataFrame) -> None:
+    raw = pd.read_parquet(INPUT_MATCHES)
+    valores = pd.read_csv(INPUT_VALORES)
+    clasicos = pd.read_csv(INPUT_CLASICOS)
+
+    clubs_raw = set(raw["equipo_local"]) | set(raw["equipo_visita"])
+    clubs_feat = set(features_df["equipo_local"]) | set(features_df["equipo_visita"])
+    clubs_val = set(valores["equipo"])
+    clubs_cla = set(clasicos["equipo_a"]) | set(clasicos["equipo_b"])
+
+    assert len(clubs_raw) == 38
+    assert clubs_feat == clubs_raw
+    assert clubs_val == clubs_raw, f"Diferencia en valores_plantel: {clubs_val ^ clubs_raw}"
+    assert clubs_cla.issubset(clubs_raw), f"Equipos fantasma en clasicos: {clubs_cla - clubs_raw}"
+    assert clubs_raw.issubset(CANONICAL_TEAMS)
+
+    assert not valores.duplicated(subset=["temporada", "equipo"]).any(), "Duplicados (temporada, equipo) en valores_plantel"
+    unordered_pairs = [frozenset((a, b)) for a, b in zip(clasicos["equipo_a"], clasicos["equipo_b"])]
+    assert len(unordered_pairs) == len(set(unordered_pairs)), "Pares duplicados (A-B / B-A) en clasicos_chile.csv"
+
+
+def test_squad_values_strictly_positive_or_nan_and_log_ratio(features_df: pd.DataFrame) -> None:
+    valores = pd.read_csv(INPUT_VALORES)
+    assert list(valores.columns) == ["temporada", "equipo", "valor_plantel_eur_m"]
+    v_ok = valores["valor_plantel_eur_m"].dropna()
+    assert (v_ok > 0.0).all(), "valores_plantel_eur_m debe ser estrictamente positivo o NaN (nunca 0)"
+
+    for col in ("valor_plantel_local", "valor_plantel_visita"):
+        non_null = features_df[col].dropna()
+        assert (non_null > 0.0).all(), f"{col} debe ser estrictamente positivo o NaN (nunca 0)"
+
+    both_present = features_df["valor_plantel_local"].notna() & features_df["valor_plantel_visita"].notna()
+    expected_log = np.log(
+        features_df.loc[both_present, "valor_plantel_local"] / features_df.loc[both_present, "valor_plantel_visita"]
+    )
+    assert features_df.loc[both_present, "log_ratio_valor_plantel"].notna().all()
+    assert np.allclose(features_df.loc[both_present, "log_ratio_valor_plantel"], expected_log, atol=1e-5)
+    assert features_df.loc[~both_present, "log_ratio_valor_plantel"].isna().all()

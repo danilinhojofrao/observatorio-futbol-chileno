@@ -171,7 +171,8 @@ def test_clasicos_seed_catalog(partidos_df: pd.DataFrame) -> None:
     assert len(unordered_pairs) == len(set(unordered_pairs)), "Existen pares duplicados (A-B / B-A) en clasicos_chile.csv"
 
     assert set(df["tipo"].unique()).issubset(VALID_RIVALRY_TYPES), "Valores inválidos en columna tipo"
-    assert df["intensidad"].isna().all(), "La columna intensidad debe quedar vacía para llenado manual"
+    assert df["intensidad"].notna().all(), "Todos los clásicos deben tener intensidad asignada"
+    assert df["intensidad"].between(0.0, 5.0).all(), "intensidad debe estar en rango [0.0, 5.0]"
     assert df["nombre_clasico"].notna().all() and df["notas"].notna().all()
 
 
