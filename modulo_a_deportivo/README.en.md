@@ -13,9 +13,9 @@ The system adopts a dual architecture that separates goal-count modeling from or
 * **Generative Engine (`M5` — expected goals, Over/Under, handicaps, and exact scores):**
   A regularized evolution of the Dixon & Coles (1997) framework without the $\rho$ parameter, based on two centered independent Poisson rates ($c_0$) with home advantage ($\gamma$), sum-to-zero attack ($\alpha_i$) and defense ($\beta_i$) strengths, Ridge $L_2$ penalization ($\lambda_{\text{reg}} = 5$), division-specific exponential time decay (`half-life = 365 days` in Primera A; `240 days` in Primera B), and an asymmetric altitude shock ($\phi$ for venues $\ge 1,800\text{ m}$ above sea level hosting visitors with a home base altitude $< 1,500\text{ m}$):
 
-$$\log \lambda_{ij} = c_0 + \gamma + \alpha_i + \beta_j + \phi \cdot \mathbb{I}(\text{altitude\_shock})$$
+$$\log \lambda_{ij} = c_0 + \gamma + \alpha_i + \beta_j + \phi \cdot \mathbb{I}(\text{choque altura})$$
 
-$$\log \mu_{ij} = c_0 + \alpha_j + \beta_i - \phi \cdot \mathbb{I}(\text{altitude\_shock})$$
+$$\log \mu_{ij} = c_0 + \alpha_j + \beta_i - \phi \cdot \mathbb{I}(\text{choque altura})$$
 
 * **Official 1X2 Engine (`Linear Pool 65/35`):**
   A convex linear combination—with weights fixed *a priori* before evaluating 2025—of the 1X2 probabilities from `M5` and `MOV-Elo (+ altitude)` mapped via Ordered Logistic Regression (frozen with parameters estimated on `2016–2024`: $K_0 = 1.07$, $\delta = 1.500$, $H_0 = 49.6$, $\beta_{\text{alt}} = 122.1$):
