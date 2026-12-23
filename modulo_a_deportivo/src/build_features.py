@@ -360,13 +360,22 @@ def build_features(
     clasicos_df: pd.DataFrame | None = None,
     valores_df: pd.DataFrame | None = None,
     *,
+    include_transfermarkt: bool = False,
     save: bool = True,
 ) -> pd.DataFrame:
-    """Construye la tabla completa de variables pre-partido y opcionalmente la guarda."""
+    """Construye la tabla completa de variables pre-partido y opcionalmente la guarda.
+
+    Por defecto (`include_transfermarkt=False`) genera la versión pública sin columnas
+    de valor de plantel de Transfermarkt.
+    """
     raw_matches = matches_df.copy() if matches_df is not None else pd.read_parquet(INPUT_MATCHES)
     estadios = stadiums_df.copy() if stadiums_df is not None else pd.read_csv(INPUT_STADIUMS)
     clasicos = clasicos_df.copy() if clasicos_df is not None else pd.read_csv(INPUT_CLASICOS)
-    valores = valores_df.copy() if valores_df is not None else pd.read_csv(INPUT_VALORES)
+    valores = (
+        valores_df.copy()
+        if valores_df is not None
+        else (pd.read_csv(INPUT_VALORES) if include_transfermarkt and INPUT_VALORES.exists() else None)
+    )
 
     # Validar que no existan estadios con superficie desconocida
     if (estadios["superficie"] == "desconocido").any():
@@ -533,26 +542,35 @@ def build_features(
     df["tipo_clasico"] = pd.array(tipo_clasico, dtype="string")
     df["intensidad_clasico"] = np.array(intensidad_clasico, dtype=np.float64)
 
-    # 7. Valores de mercado de planteles (left_join por temporada y club; estrictamente > 0 o NaN)
-    valores["temporada"] = valores["temporada"].astype(str)
-    valores["valor_plantel_eur_m"] = pd.to_numeric(valores["valor_plantel_eur_m"], errors="coerce")
-    valores.loc[valores["valor_plantel_eur_m"] <= 0, "valor_plantel_eur_m"] = np.nan
+    # 7. Valores de mercado de planteles (opcional, solo en modo local privado)
+    if include_transfermarkt and valores is not None:
+        valores["temporada"] = valores["temporada"].astype(str)
+        valores["valor_plantel_eur_m"] = pd.to_numeric(valores["valor_plantel_eur_m"], errors="coerce")
+        valores.loc[valores["valor_plantel_eur_m"] <= 0, "valor_plantel_eur_m"] = np.nan
 
-    val_loc = valores.rename(
-        columns={"equipo": "equipo_local", "valor_plantel_eur_m": "valor_plantel_local"}
-    )
-    val_vis = valores.rename(
-        columns={"equipo": "equipo_visita", "valor_plantel_eur_m": "valor_plantel_visita"}
-    )
-    df = df.merge(val_loc[["temporada", "equipo_local", "valor_plantel_local"]], on=["temporada", "equipo_local"], how="left")
-    df = df.merge(val_vis[["temporada", "equipo_visita", "valor_plantel_visita"]], on=["temporada", "equipo_visita"], how="left")
+        val_loc = valores.rename(
+            columns={"equipo": "equipo_local", "valor_plantel_eur_m": "valor_plantel_local"}
+        )
+        val_vis = valores.rename(
+            columns={"equipo": "equipo_visita", "valor_plantel_eur_m": "valor_plantel_visita"}
+        )
+        df = df.merge(
+            val_loc[["temporada", "equipo_local", "valor_plantel_local"]],
+            on=["temporada", "equipo_local"],
+            how="left",
+        )
+        df = df.merge(
+            val_vis[["temporada", "equipo_visita", "valor_plantel_visita"]],
+            on=["temporada", "equipo_visita"],
+            how="left",
+        )
 
-    ratio = df["valor_plantel_local"] / df["valor_plantel_visita"]
-    df["log_ratio_valor_plantel"] = np.where(
-        df["valor_plantel_local"].notna() & df["valor_plantel_visita"].notna(),
-        np.round(np.log(ratio), 6),
-        np.nan,
-    )
+        ratio = df["valor_plantel_local"] / df["valor_plantel_visita"]
+        df["log_ratio_valor_plantel"] = np.where(
+            df["valor_plantel_local"].notna() & df["valor_plantel_visita"].notna(),
+            np.round(np.log(ratio), 6),
+            np.nan,
+        )
 
     # Limpiar columnas auxiliares de ordenamiento
     df = df.drop(columns=["_jornada_num", "_fecha_dt", "_sort_dt", "_season_rank"])

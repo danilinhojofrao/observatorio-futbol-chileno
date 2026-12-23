@@ -43,6 +43,10 @@ logs/
 .wiki_cache/
 audit_*_results.json
 
+# Datos de Transfermarkt (solo uso local / ablación privada — excluidos de la versión pública)
+modulo_a_deportivo/data/valor_mercado_planteles_2016_2026.xlsx
+modulo_a_deportivo/data/valores_plantel_2016_2026.csv
+
 # Tests, linters y type-checkers
 .pytest_cache/
 .coverage

@@ -214,39 +214,52 @@ def test_intensidad_clasico_continuous_range_no_nans(features_df: pd.DataFrame) 
 
 def test_same_38_clubs_no_phantoms_or_duplicates(features_df: pd.DataFrame) -> None:
     raw = pd.read_parquet(INPUT_MATCHES)
-    valores = pd.read_csv(INPUT_VALORES)
     clasicos = pd.read_csv(INPUT_CLASICOS)
 
     clubs_raw = set(raw["equipo_local"]) | set(raw["equipo_visita"])
     clubs_feat = set(features_df["equipo_local"]) | set(features_df["equipo_visita"])
-    clubs_val = set(valores["equipo"])
     clubs_cla = set(clasicos["equipo_a"]) | set(clasicos["equipo_b"])
 
     assert len(clubs_raw) == 38
     assert clubs_feat == clubs_raw
-    assert clubs_val == clubs_raw, f"Diferencia en valores_plantel: {clubs_val ^ clubs_raw}"
     assert clubs_cla.issubset(clubs_raw), f"Equipos fantasma en clasicos: {clubs_cla - clubs_raw}"
     assert clubs_raw.issubset(CANONICAL_TEAMS)
 
-    assert not valores.duplicated(subset=["temporada", "equipo"]).any(), "Duplicados (temporada, equipo) en valores_plantel"
     unordered_pairs = [frozenset((a, b)) for a, b in zip(clasicos["equipo_a"], clasicos["equipo_b"])]
     assert len(unordered_pairs) == len(set(unordered_pairs)), "Pares duplicados (A-B / B-A) en clasicos_chile.csv"
 
 
-def test_squad_values_strictly_positive_or_nan_and_log_ratio(features_df: pd.DataFrame) -> None:
-    valores = pd.read_csv(INPUT_VALORES)
-    assert list(valores.columns) == ["temporada", "equipo", "valor_plantel_eur_m"]
-    v_ok = valores["valor_plantel_eur_m"].dropna()
-    assert (v_ok > 0.0).all(), "valores_plantel_eur_m debe ser estrictamente positivo o NaN (nunca 0)"
+def test_no_transfermarkt_columns_in_public_features(features_df: pd.DataFrame) -> None:
+    forbidden = {"valor_plantel_local", "valor_plantel_visita", "log_ratio_valor_plantel"}
+    csv_cols = set(pd.read_csv(OUTPUT_CSV, nrows=1).columns)
+    assert not (forbidden & set(features_df.columns)), f"Columnas Transfermarkt en parquet público: {forbidden & set(features_df.columns)}"
+    assert not (forbidden & csv_cols), f"Columnas Transfermarkt en csv público: {forbidden & csv_cols}"
 
-    for col in ("valor_plantel_local", "valor_plantel_visita"):
-        non_null = features_df[col].dropna()
-        assert (non_null > 0.0).all(), f"{col} debe ser estrictamente positivo o NaN (nunca 0)"
 
-    both_present = features_df["valor_plantel_local"].notna() & features_df["valor_plantel_visita"].notna()
-    expected_log = np.log(
-        features_df.loc[both_present, "valor_plantel_local"] / features_df.loc[both_present, "valor_plantel_visita"]
-    )
-    assert features_df.loc[both_present, "log_ratio_valor_plantel"].notna().all()
-    assert np.allclose(features_df.loc[both_present, "log_ratio_valor_plantel"], expected_log, atol=1e-5)
-    assert features_df.loc[~both_present, "log_ratio_valor_plantel"].isna().all()
+def test_cuotas_2025_integrity(features_df: pd.DataFrame) -> None:
+    cuotas_path = DATA_DIR / "cuotas_2025.csv"
+    assert cuotas_path.exists(), f"No existe {cuotas_path}"
+    cu = pd.read_csv(cuotas_path)
+    expected_cols = [
+        "fecha_partido",
+        "division",
+        "equipo_local",
+        "equipo_visita",
+        "cuota_L",
+        "cuota_E",
+        "cuota_V",
+        "fuente",
+        "tipo_cuota",
+    ]
+    assert list(cu.columns) == expected_cols
+    assert cu.notna().all().all(), "cuotas_2025.csv no debe contener NAs"
+    for col in ("cuota_L", "cuota_E", "cuota_V"):
+        assert (cu[col] > 1.0).all(), f"Cuota inválida <= 1.0 en {col}"
+    overround = (1.0 / cu["cuota_L"]) + (1.0 / cu["cuota_E"]) + (1.0 / cu["cuota_V"])
+    assert overround.between(1.02, 1.15).all(), f"Overround fuera de rango de mercado: {overround.min()}–{overround.max()}"
+
+    pf25 = features_df[features_df["temporada"].astype(str) == "2025"]
+    joined = pf25.merge(cu, on=["fecha_partido", "division", "equipo_local", "equipo_visita"], how="inner", validate="one_to_one")
+    assert len(joined) == len(pf25) == 480
+    assert int((joined["division"] == "primera_a").sum()) == 240
+    assert int((joined["division"] == "primera_b").sum()) == 240
