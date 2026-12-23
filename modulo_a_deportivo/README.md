@@ -11,9 +11,9 @@ El sistema adopta una arquitectura dual que separa la modelación de conteos de 
 * **Motor Generativo (`M5` — goles esperados, Over/Under, hándicaps y marcadores exactos):**
   Evolución regularizada del marco de Dixon & Coles (1997) sin el parámetro $\rho$, basada en dos tasas de Poisson independientes centradas ($c_0$) con ventaja local ($\gamma$), fuerzas de ataque ($\alpha_i$) y defensa ($\beta_i$) con restricción de suma cero, penalización Ridge $L_2$ ($\lambda_{\text{reg}} = 5$), decaimiento temporal exponencial diferenciado (`vida media = 365 días` en Primera A; `240 días` en Primera B) y choque asimétrico de altitud ($\phi$ para sedes $\ge 1.800\text{ msnm}$ recibiendo visitantes cuya altitud base es $< 1.500\text{ msnm}$):
 
-$$\log \lambda_{ij} = c_0 + \gamma + \alpha_i + \beta_j + \phi \cdot \mathbb{I}(\text{choque\_altura})$$
+$$\log \lambda_{ij} = c_0 + \gamma + \alpha_i + \beta_j + \phi \cdot \mathbb{I}(\text{choque altura})$$
 
-$$\log \mu_{ij} = c_0 + \alpha_j + \beta_i - \phi \cdot \mathbb{I}(\text{choque\_altura})$$
+$$\log \mu_{ij} = c_0 + \alpha_j + \beta_i - \phi \cdot \mathbb{I}(\text{choque altura})$$
 
 * **Motor Oficial 1X2 (`Linear Pool 65/35`):**
   Combinación lineal convexa —con pesos fijados *a priori* antes de evaluar 2025— de las probabilidades 1X2 de `M5` y de `MOV-Elo (+ altura)` mapeado vía Regresión Logística Ordinal (congelado con parámetros estimados en `2016–2024`: $K_0 = 1.07$, $\delta = 1.500$, $H_0 = 49.6$, $\beta_{\text{alt}} = 122.1$):
