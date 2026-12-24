@@ -82,7 +82,7 @@ $$\text{RPS}(p, a) = \frac{1}{2}\left[(p_L - a_L)^2 + ((p_L + p_E) - (a_L + a_E)
 
 * **Log-Loss (Ignorance Score) y ECE:** El Log-Loss complementa al RPS por su mayor potencia discriminativa en muestras medianas al ser una regla estrictamente local (Wheatcroft, 2021). El **Expected Calibration Error (ECE)** en 10 deciles y las pendientes logísticas auditan la calibración por clase ($L, E, V$).
 
-* **Diebold-Mariano (DM) y Bootstrap Agrupado por Jornada:** Las diferencias emparejadas partido a partido ($\Delta\text{RPS} = \text{RPS}_{\text{mod}} - \text{RPS}_{\text{ref}}$, con `DM > 0` indicando mejora) se acompañan de intervalos de confianza al 95 % por **bootstrap no paramétrico agrupado (*clustered*) por temporada-división-jornada** (`B = 2.000`, `seed = 1897`), respetando la correlación contemporánea entre encuentros de una misma fecha.
+* **Diebold-Mariano (DM) y Bootstrap Agrupado por Jornada:** Las diferencias emparejadas partido a partido ($`\Delta\text{RPS} = \text{RPS}_{\text{mod}} - \text{RPS}_{\text{ref}}`$, con `DM > 0` indicando mejora) se acompañan de intervalos de confianza al 95 % por **bootstrap no paramétrico agrupado (*clustered*) por temporada-división-jornada** (`B = 2.000`, `seed = 1897`), respetando la correlación contemporánea entre encuentros de una misma fecha.
 
 * **Contraste Conjunto Wald + LRT y $\Delta\text{AIC}$:** En modelos anidados estimados por máxima verosimilitud (GLM Poisson y *Ordered Logit*), se exige concordancia entre el **LRT** ($LR = 2(\ell_1 - \ell_0) \sim \chi^2_k$, robusto ante asimetrías de curvatura), el **test de Wald** ($W = (\hat{\beta}/\text{SE})^2 \sim \chi^2_1$) y $\Delta\text{AIC} < -2$.
 
