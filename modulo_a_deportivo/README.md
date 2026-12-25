@@ -127,7 +127,7 @@ Este módulo fue construido mediante iteración crítica continua entre **Danilo
   * Ejecutó la revisión sistemática de literatura 2010–2026 (**Deep Research**) para priorizar GAS, ratings ordinales y pools convexos sobre distribuciones complejas de bajo retorno OOS.
   * Detectó y corrigió un error silencioso de *name shadowing* en `dplyr::summarise()` en el Intento 7 (`DM = 0.02` en la referencia), asegurando inferencia exacta en Intentos 8, 9 y 2025.
   * Corrigió la formulación algebraica del `65/35` (de una mezcla anidada equivalente a `82.5/17.5` hacia la mezcla directa `0.65 M5 + 0.35 MOV-Elo`).
-  * Aplicó la descomposición de varianza OOS para contextualizar el Pseudo-$R^2$ (`0.78 %`) frente al ruido de Poisson, manteniendo disciplina anti-*p-hacking* antes de abrir `2025`.
+  * Aplicó la descomposición de varianza OOS para contextualizar el Pseudo-$`R^2`$ (`0.78 %`) frente al ruido de Poisson, manteniendo disciplina anti-*p-hacking* antes de abrir `2025`.
 
 ---
 
