@@ -128,7 +128,7 @@ This module was built through continuous critical iteration between **Danilo Jof
   * Conducted a systematic 2010–2026 literature review (**Deep Research**) to prioritize GAS, ordinal ratings, and convex pools over complex distributions with low OOS return.
   * Detected and fixed a silent `dplyr::summarise()` name-shadowing bug in Iteration 7 (`DM = 0.02` on the reference), ensuring exact inference across Iterations 8, 9, and 2025.
   * Corrected the algebraic formulation of `65/35` (from a nested mixture equivalent to `82.5/17.5` to the direct mixture `0.65 M5 + 0.35 MOV-Elo`).
-  * Applied OOS variance decomposition to contextualize Pseudo-$R^2$ (`0.78%`) against Poisson noise while maintaining anti-*p-hacking* discipline before opening `2025`.
+  * Applied OOS variance decomposition to contextualize Pseudo-$`R^2`$ (`0.78%`) against Poisson noise while maintaining anti-*p-hacking* discipline before opening `2025`.
 
 ---
 
