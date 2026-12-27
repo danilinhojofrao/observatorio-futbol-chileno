@@ -83,7 +83,7 @@ $$\text{RPS}(p, a) = \frac{1}{2}\left[(p_H - a_H)^2 + ((p_H + p_D) - (a_H + a_D)
 
 * **Log-Loss (Ignorance Score) & ECE:** Log-Loss complements RPS with higher discriminative power in medium samples as a strictly local scoring rule (Wheatcroft, 2021). **Expected Calibration Error (ECE)** across 10 deciles and logistic calibration slopes audit class-wise reliability ($H, D, A$).
 
-* **Diebold-Mariano (DM) & Matchday-Clustered Bootstrap:** Match-by-match paired loss differentials ($\Delta\text{RPS} = \text{RPS}_{\text{mod}} - \text{RPS}_{\text{ref}}$, with `DM > 0` indicating improvement) are paired with 95% confidence intervals via **non-parametric block bootstrap clustered by season-division-matchday** (`B = 2,000`, `seed = 1897`), preserving contemporaneous correlation within matchdays.
+* **Diebold-Mariano (DM) & Matchday-Clustered Bootstrap:** Match-by-match paired loss differentials ($`\Delta\text{RPS} = \text{RPS}_{\text{mod}} - \text{RPS}_{\text{ref}}`$, with `DM > 0` indicating improvement) are paired with 95% confidence intervals via **non-parametric block bootstrap clustered by season-division-matchday** (`B = 2,000`, `seed = 1897`), preserving contemporaneous correlation within matchdays.
 
 * **Joint Wald + LRT & $\Delta\text{AIC}$:** For nested maximum-likelihood models (Poisson GLM and Ordered Logit), inclusion requires agreement across the **Likelihood Ratio Test** ($LR = 2(\ell_1 - \ell_0) \sim \chi^2_k$, robust to curvature asymmetries), the **Wald test** ($W = (\hat{\beta}/\text{SE})^2 \sim \chi^2_1$), and $\Delta\text{AIC} < -2$.
 
